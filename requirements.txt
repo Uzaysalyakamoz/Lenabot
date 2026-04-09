@@ -1,0 +1,7 @@
+tweepy
+requests
+transformers
+torch
+deep-translator
+flask
+gunicorn

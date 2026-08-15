@@ -10,11 +10,11 @@ from transformers import pipeline
 from deep_translator import GoogleTranslator
 
 # --- LENA PERSONA VE AYARLAR ---
-BEARER_TOKEN = "AAAAAAAAAAAAAAAAAAAAALeS8wEAAAAA9SyPOkYDXthY9kCQ0wjEQNHZtyU%3DiW1xv5aw0MnSh9wfqkhJfXcj7Us6KQWUvwY816CfoUasxOCrDv"
-API_KEY = "xUUnYXc2zV1URbahSBjsBxE7M"
-API_SECRET = "bAA5Wp4gjeb5YOS4dS667RH2iWbRhgAoDkccFC5E0fW4cr6mCh"
-ACCESS_TOKEN = "1882844483198349312-AtVdy6Se20ioDfewVODrTFtMMQJKh1"
-ACCESS_TOKEN_SECRET = "Wc7JTSqcpkJv6gm4wszOFle03zPjkdWiPgc42QXzc4TXO"
+BEARER_TOKEN = "Your"
+API_KEY = "Your"
+API_SECRET = "Your"
+ACCESS_TOKEN = "Your"
+ACCESS_TOKEN_SECRET = "Your"
 
 client = tweepy.Client(bearer_token=BEARER_TOKEN, consumer_key=API_KEY, consumer_secret=API_SECRET, access_token=ACCESS_TOKEN, access_token_secret=ACCESS_TOKEN_SECRET)
 auth = tweepy.OAuth1UserHandler(API_KEY, API_SECRET, ACCESS_TOKEN, ACCESS_TOKEN_SECRET)
